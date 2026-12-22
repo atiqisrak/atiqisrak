@@ -1,230 +1,93 @@
-<!-- ################################################################# -->
-<!--                        HEADER & BANNER                            -->
-<!-- ################################################################# -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,45&height=250&section=header&text=Atiq%20Israk&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Product%20Leader%20%7C%20AI%20Specialist%20%7C%20Ex-Full-Stack%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" width="100%" />
-</div>
-
-<p align="center">
-  <a href="https://atiqisrak.space"><img src="https://img.shields.io/badge/🌐_Portfolio-atiqisrak.space-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/atiq-israk/"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/atiqisrak"><img src="https://img.shields.io/badge/𝕏_Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:atiqisrak@gmail.com"><img src="https://img.shields.io/badge/📫_Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<p>
+<a href="https://atiqisrak.space/"><picture><source media="(max-width: 767px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" width="816" alt="Atiq Israk, Senior Product Manager in Dhaka, Bangladesh. I lead products from first idea to profitable scale, and use AI only where it moves a number."></picture></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=atiqisrak&style=flat-square&color=blueviolet&label=Profile+Views" alt="Profile Views" />
+<p>
+<a href="https://atiqisrak.space/"><img src="assets/btn-portfolio.webp" width="210" alt="Visit atiqisrak.space"></a><a href="https://www.linkedin.com/in/atiq-israk/"><img src="assets/btn-linkedin.webp" width="148" alt="LinkedIn"></a><a href="https://www.producthunt.com/@atiqisrak"><img src="assets/btn-producthunt.webp" width="185" alt="Product Hunt"></a><a href="https://twitter.com/atiqisrak"><img src="assets/btn-x.webp" width="95" alt="X"></a><a href="mailto:hello@atiqisrak.space"><img src="assets/btn-email.webp" width="125" alt="Email"></a>
 </p>
 
----
+I'm a **Senior AI Product Manager at Chromatics AI**, based in **Dhaka, Bangladesh**. I started as a frontend developer, learned operational discipline on Toyota systems at Navana, and have shipped **15+ products** across AI, SaaS, e-commerce, healthcare and restaurants.
 
-<!-- ################################################################# -->
-<!--                        EXECUTIVE SUMMARY                          -->
-<!-- ################################################################# -->
+Right now I lead [Bento](https://atiqisrak.space/projects/bento/), [Aisha](https://atiqisrak.space/projects/aisha/), [Get Suggested AI](https://atiqisrak.space/projects/chromatics-geo/) and [XStereotype](https://atiqisrak.space/projects/xstereotype/).
 
-## 🚀 The TL;DR
+<br>
 
-I am a **Product Manager and AI Specialist** who bridges the gap between deep technical architecture and revenue-driven business strategy. My journey started in the trenches as a Full-Stack Software Engineer, transitioned into technical project management (rooted in lean operations at Navana/Toyota), and evolved into leading product teams for enterprise SaaS, MACH architectures, and AI systems.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.webp"><img src="assets/head-work-light.webp" width="440" alt="Selected work: four products, four numbers that moved"></picture></h3>
 
-I don't just ship features—I engineer business engines that lower operational costs, drive user retention, and multiply revenue.
-
-### 🎯 Core Pillars of Expertise
-*   **🧠 Product Vision & Strategy:** GTM planning, roadmap prioritization, and translating complex user problems into scalable software.
-*   **🤖 Applied AI & Automation:** Integrating Generative AI, NLP, and intelligent workflows into legacy systems to cut costs and boost efficiency.
-*   **🏗️ Enterprise Architecture:** Leading headless (MACH) SaaS transformations and offline-first IoT/RFID deployments.
-*   **🎨 User-Centric Execution:** Deep UX research, A/B testing, and conversion rate optimization (CRO) for high-traffic platforms.
-
----
-
-<!-- ################################################################# -->
-<!--                       KEY IMPACT METRICS                          -->
-<!-- ################################################################# -->
-
-## 📈 Impact at Scale
-
-<div align="center">
-
-| 🚀 Revenue & Growth | ⚙️ Efficiency & Operations | 🌍 Scale & Reach |
-| :--- | :--- | :--- |
-| **264% Revenue Growth**<br>Generated via AI integration programs | **$60K+ Annual Savings**<br>Through workflow automation | **863,000+ Downloads**<br>Across digital web templates globally |
-| **20% Lift in Conversions**<br>Optimizing E-commerce UX | **40% Boost**<br>In healthcare scheduling efficiency | **430,000+ Purchases**<br>From engineered digital products |
-| **45% Drop**<br>In cart abandonment rates | **30% Faster Deployments**<br>Transitioning to MACH CMS architecture | **675,000+ Assets**<br>Tracked concurrently via RFID systems |
-
-</div>
-
----
-
-<!-- ################################################################# -->
-<!--                       DEEP DIVE: PORTFOLIO                        -->
-<!-- ################################################################# -->
-
-## 🛠️ Product Portfolio & Case Studies
-
-*Click to expand the details of my most impactful shipped products.*
+<p>
+<a href="https://atiqisrak.space/projects/assetiq/"><img src="assets/case-assetiq.webp" width="408" alt="AssetIQ: 264% revenue growth and 99.4% inventory accuracy with RFID and AI"></a><a href="https://atiqisrak.space/projects/bento/"><img src="assets/case-bento.webp" width="408" alt="Bento: an AI social media manager that saves 11 hours per brand, per week, in private beta"></a><a href="https://atiqisrak.space/projects/chromatics-geo/"><img src="assets/case-getsuggested.webp" width="408" alt="Get Suggested AI: 35% lift in brand sentiment scores across AI search"></a><a href="https://atiqisrak.space/projects/xstereotype/"><img src="assets/case-xstereotype.webp" width="408" alt="XStereotype: 3,000+ campaigns scored, with a 6% conversion lift"></a>
+</p>
 
 <details>
-<summary><b>📦 AssetIQ: Real-Time Enterprise Asset Management</b></summary>
+<summary><b>More case studies</b></summary>
 <br>
 
-*   **The Problem:** Enterprises losing millions due to untracked inventory and stockouts.
-*   **The Solution:** An RFID/IoT-powered, offline-first inventory system offering real-time visibility.
-*   **The Impact:** Successfully tracking **675,000+ concurrent assets**, drastically reducing guessing games, solving chronic stockouts, and ensuring 99.4% inventory accuracy.
+| Product | What changed |
+| :--- | :--- |
+| [Toyota systems](https://atiqisrak.space/projects/toyota-systems/) | $40M saved through workflow automation at Navana |
+| [Sumo](https://atiqisrak.space/projects/sumo/) | About 90% fewer billing and queue errors, 25% less food waste |
+| [Mave LMS](https://atiqisrak.space/projects/mave-lms/) | 40% higher course completion, 20% more user acquisition |
+| [Mave CMS](https://atiqisrak.space/projects/mave-cms/) | 30% faster deployments, 20% lower operating cost |
+| [Aranya](https://atiqisrak.space/projects/aranya/) | 20% conversion lift, 45% less cart abandonment |
+| [United Hospital](https://atiqisrak.space/projects/uhl/) | 60% faster scheduling, 40% efficiency gain |
+| [Gloria Jean's Coffees](https://atiqisrak.space/projects/gloria-jeans/) | 27% more sales, 65% digital orders |
+| [Navbot](https://atiqisrak.space/projects/navbot/) | 85% of inquiries automated, 75% faster response |
+| [Neoshift](https://atiqisrak.space/projects/neoshift/) | Point of sale running in 1,000+ restaurants |
+
+[See all work](https://atiqisrak.space/work/)
 </details>
 
-<details>
-<summary><b>🌐 MAVE CMS & LMS: The MACH Architecture Revolution</b></summary>
 <br>
 
-*   **The Problem:** Sluggish deployments, heavy technical overhead, and poor course completion rates in legacy systems.
-*   **The Solution:** An enterprise headless SaaS (MACH) content and learning management ecosystem.
-*   **The Impact:** Streamlined deployment cycles by **30%**. The AI-integrated LMS boosted course completion rates by **40%** and reduced student dropouts by **25%**.
-</details>
-
-<details>
-<summary><b>🍽️ SUMO: Smart Restaurant Operations</b></summary>
-<br>
-
-*   **The Problem:** Restaurant chaos—disconnected POS systems, untracked inventory, and high cart abandonment on digital menus.
-*   **The Solution:** A unified POS, operations, and IoT nervous system designed for the F&B industry.
-*   **The Impact:** Optimized the entire checkout and operational path, cutting digital cart abandonment by **45%** and turning chaotic kitchens into self-running systems.
-</details>
-
-<details>
-<summary><b>🤖 NAVBOT: Conversational AI CRM</b></summary>
-<br>
-
-*   **The Problem:** High customer support costs and friction during user onboarding.
-*   **The Solution:** An intelligent NLP chatbot integrated directly into the CRM infrastructure.
-*   **The Impact:** Automated the onboarding flow, drove a **170% growth in the user base**, and saved over **$20,000 annually** in support costs.
-</details>
-
-<details>
-<summary><b>🌿 Aranya & UHL Healthcare: Digital Transformations</b></summary>
-<br>
-
-*   **Aranya (E-Commerce):** Led a Next.js digital transformation that delivered **35% faster page load times** and a **27% boost in sales** through enhanced UX architecture.
-*   **UHL (Healthcare):** Built a comprehensive portal for scheduling and EHR management, driving a **40% operational efficiency boost** across the hospital network.
-</details>
-
----
-
-<!-- ################################################################# -->
-<!--                        COMMIT TRACKER & STATS                     -->
-<!-- ################################################################# -->
-
-## 📊 The Engineer's DNA (GitHub Metrics)
-
-Even as a Product Manager, I stay deeply connected to the codebase. Here is my development footprint:
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atiqisrak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=atiqisrak&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atiqisrak&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-  <img src="https://github-profile-trophy.vercel.app/?username=atiqisrak&theme=tokyonight&no-frame=true&row=1&column=3&margin-w=15" alt="GitHub Trophies" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atiqisrak&theme=tokyonight&hide_border=true&area=true&custom_title=Full-Stack%20%26%20Product%20Commit%20Graph&cache_seconds=86400" alt="Commit Activity Graph" width="100%" />
-</div>
-
----
-
-<!-- ################################################################# -->
-<!--                      SKILLS & TECH STACK                          -->
-<!-- ################################################################# -->
-
-## 🧰 Tech, Tooling, & Frameworks
-
-<div align="center">
-
-**Product Management & Analytics**<br>
-<img src="https://img.shields.io/badge/Product_Strategy-FF4500?style=for-the-badge&logo=producthunt&logoColor=white" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
-<img src="https://img.shields.io/badge/Mixpanel-7856FF?style=for-the-badge&logo=mixpanel&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+<p>
+<a href="https://atiqisrak.space/approach/"><picture><source media="(max-width: 767px)" srcset="assets/band-mobile.webp"><img src="assets/band.webp" width="816" alt="Most PMs manage roadmaps. I manage outcomes, the number a feature must move before we build it. $40M saved automating Toyota workflows, 264% revenue growth with AssetIQ, 1,000+ restaurants running Neoshift POS, 863K+ template downloads."></picture></a>
+</p>
 
 <br>
 
-**AI & Automation**<br>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Make.com-FF4F00?style=for-the-badge&logo=make&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/IoT_/_RFID-000000?style=for-the-badge&logo=arduino&logoColor=white" />
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-labs-dark.webp"><img src="assets/head-labs-light.webp" width="440" alt="Labs: free tools I built, and use myself"></picture></h3>
+
+<p>
+<a href="https://atiqisrak.space/tools/geo-audit/"><img src="assets/tool-ai-geo.webp" width="408" alt="AI GEO: find out why AI search skips your page, and fix it"></a><a href="https://atiqisrak.space/tools/localclip/"><img src="assets/tool-localclip.webp" width="408" alt="localclip: one long video in, captioned Reels out, with nothing uploaded"></a><a href="https://atiqisrak.space/tools/myfyi/"><img src="assets/tool-myfyi.webp" width="408" alt="MyFyi: send files straight from browser to browser, with no account"></a><a href="https://atiqisrak.space/tools/contwist/"><img src="assets/tool-contwist.webp" width="408" alt="Contwist, in beta: convert any image to any format, offline on Windows"></a><a href="https://atiqisrak.space/tools/jerry-poka/"><img src="assets/tool-jerry-poka.webp" width="408" alt="Jerry Poka, in private beta: a private AI API that turns messy text into clean JSON"></a><a href="https://atiqisrak.space/tools/setflix/"><img src="assets/tool-setflix.webp" width="408" alt="Setflix: live TV, movies, series and music in one place"></a>
+</p>
+
+<p><b>Code:</b> <a href="https://github.com/atiqisrak/geo-audit">AI GEO</a> · <a href="https://github.com/atiqisrak/localclip">localclip</a> · <a href="https://github.com/atiqisrak/myfi">MyFyi</a> · <a href="https://github.com/atiqisrak/webpi">Contwist</a> · <a href="https://github.com/atiqisrak/setflix">Setflix</a></p>
 
 <br>
 
-**Frontend & Architecture**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-experience-dark.webp"><img src="assets/head-experience-light.webp" width="440" alt="Experience: four teams, one habit, ship, then measure"></picture></h3>
+
+**Senior Product Manager, Chromatics AI** · Apr 2026 to now<br>
+Four AI products across the USA and the Netherlands.
+
+**Product Manager, Ether Technologies / Webable Digital** · Jun 2023 to Mar 2026<br>
+Eight products across infrastructure, commerce, healthcare and AI, including AssetIQ and Sumo.
+
+**Product Manager, Navana** · Aug 2020 to Mar 2023<br>
+Vehicle tracking and service automation for Toyota, plus Gloria Jean's Coffees apps and Navbot.
+
+**Frontend Web Developer, TechCare Inc.** · Feb 2019 to Jul 2020<br>
+120+ web templates with 863K+ downloads, plus Neoshift POS.
 
 <br>
 
-**Backend & Infrastructure**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MACH_Architecture-00F0FF?style=for-the-badge&logo=graphql&logoColor=black" />
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-writing-dark.webp"><img src="assets/head-writing-light.webp" width="440" alt="Writing: notes from building AI products for real"></picture></h3>
 
-</div>
+- [Why evals are the new PRD for AI product managers](https://atiqisrak.space/blogs/why-evals-are-the-new-prd-for-ai-product-managers-in-2026/)
+- [RAG vs fine-tuning vs prompts: a PM decision framework](https://atiqisrak.space/blogs/rag-vs-fine-tuning-vs-prompts-a-pm-decision-framework/)
+- [Product management in emerging markets: when constraints become your moat](https://atiqisrak.space/blogs/product-management-in-emerging-markets-when-constraints-become-your-moat/)
+- [Top 10 generative AI tools every product manager needs in 2027](https://atiqisrak.space/blogs/top-10-generative-ai-tools-every-product-manager-needs-in-2027/)
 
----
+More on [AI product management](https://atiqisrak.space/topics/ai-product-management/) and [the blog](https://atiqisrak.space/blogs/).
 
-<!-- ################################################################# -->
-<!--                        CAREER TIMELINE                            -->
-<!-- ################################################################# -->
+<br>
 
-## 💼 Professional Trajectory
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark.webp"><img src="assets/head-skills-light.webp" width="440" alt="Toolbox: I read the code, and the numbers"></picture></h3>
 
-*   🚀 **Senior Product Manager @ Chromatics AI** *(Present)*
-*   ⚡ **Product Manager @ Ether Technologies / Webable Digital** *(June 2023 to March 2026)*
-    *   Owning product strategy, GTM execution, and cross-functional leadership for enterprise MACH platforms and AI implementations.
-*   🏭 **Technical Project Manager @ Navana Group (Toyota Affiliate)**
-    *   Applied Kaizen lean manufacturing principles to digital transformation. Deployed AI CRM systems driving immediate ROI and operational savings.
-*   💻 **Software Engineer @ TechCare Inc.**
-    *   Architected and shipped 120+ digital templates. Mastered the full-stack engineering lifecycle while scaling products to 863K+ global downloads.
+<p>
+<picture><source media="(max-width: 767px)" srcset="assets/skills-mobile.webp"><img src="assets/skills.webp" width="816" alt="Product strategy, roadmaps, A/B testing, Jira, Confluence, Mixpanel, Figma, Google Analytics, Claude, OpenAI API, n8n, Make, evals, RAG, IoT and RFID, React, Next.js, TypeScript, Tailwind CSS, GSAP, Python, PHP, Laravel, PostgreSQL, Snowflake, MACH architecture"></picture>
+</p>
 
----
-
-<!-- ################################################################# -->
-<!--                       PRODUCT PHILOSOPHY                          -->
-<!-- ################################################################# -->
-
-## 🧠 My Product Philosophy
-
-> **1. Discovery Over Assumption:** The best products aren't built in a vacuum. They are built by talking to the sales team, the support desk, and the end-user. Find where the money is bleeding.
-> 
-> **2. Build the Machine, Not Just the Feature:** Implement AI where it generates actual ROI. Use automation where work repeats. Keep a ruthless grip on scope creep everywhere else.
-> 
-> **3. Compound The Gains (The Kaizen Way):** Influenced by my time at Navana/Toyota, I believe growth isn't a single magic launch. It is a hundred small, disciplined optimizations (1% improvements) that compound massively over time.
-
----
-
-<!-- ################################################################# -->
-<!--                        FOOTER & CONTACT                           -->
-<!-- ################################################################# -->
-
-<div align="center">
-  <h3>🤝 Let's Build Something Exceptional</h3>
-  <p><i>I am always open to discussing product strategy, AI integrations, or helping indie makers with free Product Hunt launch support.</i></p>
-  
-  <a href="https://atiqisrak.space"><img src="https://img.shields.io/badge/Visit_My_Website-atiqisrak.space-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/atiq-israk/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:atiqisrak@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_Email-red?style=for-the-badge&logo=gmail" /></a>
-
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,45,6,11,20&height=80&section=footer" width="100%" />
-</div>
+<p>
+<a href="mailto:hello@atiqisrak.space"><picture><source media="(max-width: 767px)" srcset="assets/cta-mobile.webp"><img src="assets/cta.webp" width="816" alt="Got a product that needs to grow? Email hello@atiqisrak.space. Dhaka, GMT+6, remote."></picture></a>
+</p>
