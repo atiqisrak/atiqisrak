@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://atiqisrak.space"><img src="https://img.shields.io/badge/🌐_Portfolio-atiqisrak.space-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/atiqisrak"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/atiq-israk/"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://twitter.com/atiqisrak"><img src="https://img.shields.io/badge/𝕏_Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="mailto:atiqisrak@gmail.com"><img src="https://img.shields.io/badge/📫_Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -47,7 +47,7 @@ I don't just ship features—I engineer business engines that lower operational 
 
 | 🚀 Revenue & Growth | ⚙️ Efficiency & Operations | 🌍 Scale & Reach |
 | :--- | :--- | :--- |
-| **~160% Revenue Growth**<br>Generated via AI integration programs | **$60K+ Annual Savings**<br>Through workflow automation | **863,000+ Downloads**<br>Across digital web templates globally |
+| **264% Revenue Growth**<br>Generated via AI integration programs | **$60K+ Annual Savings**<br>Through workflow automation | **863,000+ Downloads**<br>Across digital web templates globally |
 | **20% Lift in Conversions**<br>Optimizing E-commerce UX | **40% Boost**<br>In healthcare scheduling efficiency | **430,000+ Purchases**<br>From engineered digital products |
 | **45% Drop**<br>In cart abandonment rates | **30% Faster Deployments**<br>Transitioning to MACH CMS architecture | **675,000+ Assets**<br>Tracked concurrently via RFID systems |
 
@@ -189,7 +189,8 @@ Even as a Product Manager, I stay deeply connected to the codebase. Here is my d
 
 ## 💼 Professional Trajectory
 
-*   ⚡ **Product Manager @ Ether Technologies / Webable Digital** *(Present)*
+*   🚀 **Senior Product Manager @ Chromatics AI** *(Present)*
+*   ⚡ **Product Manager @ Ether Technologies / Webable Digital** *(June 2023 to March 2026)*
     *   Owning product strategy, GTM execution, and cross-functional leadership for enterprise MACH platforms and AI implementations.
 *   🏭 **Technical Project Manager @ Navana Group (Toyota Affiliate)**
     *   Applied Kaizen lean manufacturing principles to digital transformation. Deployed AI CRM systems driving immediate ROI and operational savings.
@@ -221,7 +222,7 @@ Even as a Product Manager, I stay deeply connected to the codebase. Here is my d
   <p><i>I am always open to discussing product strategy, AI integrations, or helping indie makers with free Product Hunt launch support.</i></p>
   
   <a href="https://atiqisrak.space"><img src="https://img.shields.io/badge/Visit_My_Website-atiqisrak.space-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/atiqisrak"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://www.linkedin.com/in/atiq-israk/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:atiqisrak@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_Email-red?style=for-the-badge&logo=gmail" /></a>
 
   <br/><br/>
